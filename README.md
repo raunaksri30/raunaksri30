@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Electronics &amp; Communication Engineering Undergraduate</strong><br />
-  VLSI &bull; RTL Design &bull; Embedded Systems &bull; 
+  VLSI &bull; RTL Design &bull; Embedded Systems 
 </p>
 
 <p align="center">
